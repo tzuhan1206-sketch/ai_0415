@@ -1,0 +1,13 @@
+[project]
+name = "ai-0415"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "joblib>=1.5.1",
+    "pandas>=2.3.0",
+    "scikit-learn>=1.7.0",
+    "streamlit>=1.45.0",
+    "xgboost>=3.1.0",
+]
